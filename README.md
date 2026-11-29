@@ -1,16 +1,16 @@
-## Hi there 👋
+# Olá, eu sou a Itamara 👋
 
-<!--
-**itamara-santos/itamara-santos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Tenho experiência em rotinas **administrativas e financeiras** (controle de caixa, conferência de relatórios e atendimento) e agora estou me especializando em **Análise de Dados**.
 
-Here are some ideas to get you started:
+## O que estou estudando
+- Excel avançado
+- SQL
+- Power BI
+- Python (pandas)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos
+Em breve, meus projetos aparecerão aqui. 👇
+
+## Contato
+- LinkedIn: https://www.linkedin.com/in/itamaradossantos/
+- E-mail: itatamaradossantos@hotmail.com
